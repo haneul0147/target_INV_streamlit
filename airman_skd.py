@@ -80,7 +80,7 @@ tab1, tab2 = st.tabs(["✈️ 공항서비스팀 출국 스케줄", "🛬 FX 입
 # 출국 FX/5X 스케줄
 # ---------------------------
 with tab1:
-    st.subheader("출국 스케줄 (FX만 표시)")
+    st.subheader("출국 스케줄 (OUTBOUND만 표시)")
     text_out = st.text_area("출국 스케줄 텍스트 붙여넣기", height=250)
     file_out = st.file_uploader("또는 출국 스케줄 엑셀 업로드", type=["xlsx"], key="outbound")
 
