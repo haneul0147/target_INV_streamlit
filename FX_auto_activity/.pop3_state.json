@@ -1,0 +1,656 @@
+{
+  "monthly_state": {
+    "2026-06_JUN": {
+      "last_saved_uidl": "178271184105P00019039_0.gpwebmail-059.cafe24.com,S=154580",
+      "last_subject": " FedEx PAX-IN & 승무원 List on 30JUN",
+      "last_sender": "Jacob Kim <raehoon.kim@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\CIQ Daily Activity on 30JUN.pdf"
+      ]
+    }
+  },
+  "date_state": {
+    "2026-06-30": {
+      "last_saved_uidl": "UID7124-1782721316",
+      "last_subject": "(REVISED)  FedEx PAX-IN & 승무원 List on 30JUN",
+      "last_sender": "Jacob Kim <raehoon.kim@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-30_CIQ Daily Activity on 30JUN.pdf"
+      ]
+    },
+    "2026-06-29": {
+      "last_saved_uidl": "178261295611P00002006_0.gpwebmail-059.cafe24.com,S=2445877",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 29JUN",
+      "last_sender": "Sun-Ju Lee <sun-ju.lee@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-29_CIQ Daily Activity on 29JUN.pdf"
+      ]
+    },
+    "2026-06-28": {
+      "last_saved_uidl": "178252628572P00001145_0.gpwebmail-059.cafe24.com,S=1039584",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 28JUN",
+      "last_sender": "Do-Yeon Choi <doyeon.choi@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-28_CIQ Daily Activity on 28JUN.pdf"
+      ]
+    },
+    "2026-06-27": {
+      "last_saved_uidl": "178246700661P00028972_0.gpwebmail-059.cafe24.com,S=141229",
+      "last_subject": "FW: FedEx PAX-IN & 승무원 List on 27JUN",
+      "last_sender": "Jae-Yeon Jang <jae-yeon.jang@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-27_Airman on 27JUN.pdf"
+      ]
+    },
+    "2026-06-26": {
+      "last_saved_uidl": "178236666859P00025733_0.gpwebmail-059.cafe24.com,S=156800",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 26JUN",
+      "last_sender": "Jung-Seok Song <jung-seok.song@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-26_CIQ Daily Activity on 26JUN.pdf"
+      ]
+    },
+    "2026-06-25": {
+      "last_saved_uidl": "178228089406P00007014_0.gpwebmail-059.cafe24.com,S=1437179",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 25JUN",
+      "last_sender": "Sung-Hoon Kwon <sung-hoon.kwon@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-25_CIQ Daily Activity 0625.pdf"
+      ]
+    },
+    "2026-06-24": {
+      "last_saved_uidl": "178219978113P00003800_0.gpwebmail-059.cafe24.com,S=145589",
+      "last_subject": "UPDATE1> FedEx PAX-IN & 승무원 List on 24JUN",
+      "last_sender": "Min-Uk Lee <min-uk.lee@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-24_REVISED CIQ Daily Activity ON 24JUN.pdf"
+      ]
+    },
+    "2026-06-04": {
+      "last_saved_uidl": "178210551570P00020754_0.gpwebmail-059.cafe24.com,S=2053538",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 04JUN",
+      "last_sender": "Lee-Soon Choi <lchoi@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-04_CIQ Daily Activity on 23Jun.pdf"
+      ]
+    },
+    "2026-06-22": {
+      "last_saved_uidl": "178201262761P00012930_0.gpwebmail-059.cafe24.com,S=152945",
+      "last_subject": "(Revised)  FedEx PAX-IN & 승무원 List on 22JUN",
+      "last_sender": "Jacob Kim <raehoon.kim@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-22_CIQ Daily Activity ON 22JUN.pdf"
+      ]
+    },
+    "2026-06-21": {
+      "last_saved_uidl": "178195249653P00029434_0.gpwebmail-059.cafe24.com,S=160803",
+      "last_subject": "UPDATE 02: FedEx PAX-IN & 승무원 List on 21JUN",
+      "last_sender": "Do-Yeon Choi <doyeon.choi@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-21_CIQ Daily Activity on 21JUN.pdf"
+      ]
+    },
+    "2026-06-20": {
+      "last_saved_uidl": "178184439534P00014579_0.gpwebmail-059.cafe24.com,S=1843458",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 20JUN",
+      "last_sender": "Jacob Kim <raehoon.kim@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-20_CIQ Daily Activity 20JUN.pdf"
+      ]
+    },
+    "2026-06-19": {
+      "last_saved_uidl": "178176021332P00010221_0.gpwebmail-059.cafe24.com,S=282677",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 19JUN",
+      "last_sender": "Min-Uk Lee <min-uk.lee@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-19_CIQ Daily Activity ON 19JUN.pdf"
+      ]
+    },
+    "2026-06-18": {
+      "last_saved_uidl": "178168875868P00022547_0.gpwebmail-059.cafe24.com,S=139955",
+      "last_subject": "(REVISED ST1`)  FedEx PAX-IN & 승무원 List on 18JUN",
+      "last_sender": "Jacob Kim <raehoon.kim@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-18_CIQ Daily Activity ON 18JUN.xlsx.pdf"
+      ]
+    },
+    "2026-06-17": {
+      "last_saved_uidl": "178158543732P00016273_0.gpwebmail-059.cafe24.com,S=135349",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 17JUN",
+      "last_sender": "Do-Yeon Choi <doyeon.choi@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-17_CIQ Daily Activity on 17JUN.pdf"
+      ]
+    },
+    "2026-06-16": {
+      "last_saved_uidl": "178150051261P00021130_0.gpwebmail-059.cafe24.com,S=3118917",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 16JUN",
+      "last_sender": "Jacob Kim <raehoon.kim@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-16_CIQ Daily Activity 16JUN.pdf"
+      ]
+    },
+    "2026-06-15": {
+      "last_saved_uidl": "178140671305P00024175_0.gpwebmail-059.cafe24.com,S=741442",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 15JUN",
+      "last_sender": "Do-Yeon Choi <doyeon.choi@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-15_CIQ Daily Activity on 15JUN.pdf"
+      ]
+    },
+    "2026-06-14": {
+      "last_saved_uidl": "178132530729P00029236_0.gpwebmail-059.cafe24.com,S=98718",
+      "last_subject": "RE: FedEx PAX-IN & 승무원 List on 14JUN",
+      "last_sender": "Jae-Yeon Jang <jae-yeon.jang@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-14_REV_Fedex Crew Activity on 14JUN.pdf"
+      ]
+    },
+    "2026-06-13": {
+      "last_saved_uidl": "178124129106P00031676_0.gpwebmail-059.cafe24.com,S=423914",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 13JUN",
+      "last_sender": "Do-Yeon Choi <doyeon.choi@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-13_CIQ Daily Activity on 13JUN.pdf"
+      ]
+    },
+    "2026-06-12": {
+      "last_saved_uidl": "178115534875P00024340_0.gpwebmail-059.cafe24.com,S=1456299",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 12Jun",
+      "last_sender": "Lee-Soon Choi <lchoi@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-12_CIQ Daily Activity on 12Jun.pdf"
+      ]
+    },
+    "2026-06-11": {
+      "last_saved_uidl": "178107042253P00019302_0.gpwebmail-059.cafe24.com,S=777931",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 11JUN",
+      "last_sender": "Hyung-Tae Kim <hkim18@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-06_JUN\\2026-06-11_Airman on 11JUN.pdf"
+      ]
+    },
+    "2026-07-01": {
+      "last_saved_uidl": "UID7133-1782721316",
+      "last_subject": "2nd RVSD FedEx PAX-IN & 승무원 List on 01JUL",
+      "last_sender": "Sun-Ju Lee <sun-ju.lee@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 01 JUL 2026\nRESER-\nUP G/T REMARKS\nVATION\nT1-GRAND HYATT ETA 04:20 L\n/02 EQ\nT2-SHERATON ETA 15:20 L\n/02 SELF\nT2-SHERATON ETA 17:50 L\n/02 EQ\nT2-SHERATON ETA 18:35 L\n02 EQ\nSHERATON-T2 ETD 08:40 L\nL EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-01_CIQ Daily Activity on 01JUN.pdf"
+      ]
+    },
+    "2026-07-10": {
+      "last_saved_uidl": "UID7181-1782721316",
+      "last_subject": "Revised> FedEx PAX-IN & 승무원 List on 10JUL",
+      "last_sender": "Min-Uk Lee <min-uk.lee@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 10 JUL 2026\nRESER-\nG/T REMARKS\nVATION\nETA 21:30 L\n후 SPOT for FX6015-10 ICN-CAN\nT1-MARRIOTT SEOUL MYEONGDONG ETA 04:20 L\n5 EQ TEL : 02-2084-1000\nT1-SHERATON ETA 04:20 L\n1 EQ\nT2-SHERATON ETA 10:55 L\n1 EQ\nETA 16:45 L\nS.D.T PVG-ICN-GUM ETD 18:25 L\nGRAND HYATT-T2 ETD 08:00 L\nEQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-10_CIQ Daily Activity ON 10JUL_REVISED.pdf"
+      ]
+    },
+    "2026-07-09": {
+      "last_saved_uidl": "UID7176-1782721316",
+      "last_subject": "RE: FedEx PAX-IN & 승무원 List on 09Jul",
+      "last_sender": "Jacob Kim <raehoon.kim@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-09_SWEENEY.pdf"
+      ]
+    },
+    "2026-07-08": {
+      "last_saved_uidl": "UID7161-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 08JUL",
+      "last_sender": "Min-Uk Lee <min-uk.lee@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 08 JUL 2026\nRESER-\n-UP G/T REMARKS\nVATION\nT2-GRAND HYATT ETA 14:10 L\n1/09 SELF\nT1-GRAND HYATT ETA 15:00 L\n1/09 EQ\nT1-SHERATON ETA 19:05 L\n1/09 EQ\nGRAND HYATT-T1 ETD 11:30 L\nF",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-08_CIQ Daily Activity ON 08JUL.pdf"
+      ]
+    },
+    "2026-07-07": {
+      "last_saved_uidl": "UID7153-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 07JUL",
+      "last_sender": "Jung-Seok Song <jung-seok.song@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-07_CIQ Dailty Activity 07JUL.pdf"
+      ]
+    },
+    "2026-07-06": {
+      "last_saved_uidl": "UID7150-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 06JUL",
+      "last_sender": "Sun-Ju Lee <sun-ju.lee@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 06 JUL 2026\nRESER-\n-UP G/T REMARKS\nVATION\nT2-SHERATON ETA 10:55 L\n1/07 EQ\nT1-SHERATON ETA 17:30 L\n1/07 EQ\nSHERATON-T2 ETD 11:10 L\n0L EQ\nGRAND HYATT-T2 ETD 11:20 L\n5L EQ\nAN",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-06_CIQ Daily Activity on 06JUL.pdf"
+      ]
+    },
+    "2026-07-05": {
+      "last_saved_uidl": "UID7147-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 05JUL",
+      "last_sender": "Ki-Bum So <ki-bum.so@fedex.com>",
+      "pdf_internal_date_text": "DUTY HOURS\nDATE : 05 JUL 2026\nRESER-\nCK-UP G/T REMARKS\nVATION\nETA 14:05 L\n073/06 SELF TO GRAND HYATT\nETA L\n073/06 SELF TO GRAND HYATT\nT2-SHERATON ETA 23:25 L",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-05_CIQ Daily Activity 05JUL.pdf"
+      ]
+    },
+    "2026-07-04": {
+      "last_saved_uidl": "UID7143-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 04JUL",
+      "last_sender": "Hyung-Tae Kim <hkim18@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-04_Airman on 04JUL.pdf"
+      ]
+    },
+    "2026-07-02": {
+      "last_saved_uidl": "UID7140-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 02JUL",
+      "last_sender": "Min-Uk Lee <min-uk.lee@fedex.com>",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-02_CIQ Daily Activity on 03JUL.pdf"
+      ]
+    },
+    "2026-07-03": {
+      "last_saved_uidl": "UID7140-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 02JUL",
+      "last_sender": "Min-Uk Lee <min-uk.lee@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 03 JUL 2026\nRESER-\nG/T REMARKS\nVATION\nT1-GRAND HYATT ETA 04:20 L\n4 EQ\nT2-SHERATON ETA 04:40 L\n4 SELF\nT2-GRAND HYATT ETA 20:05 L\n4 EQ\nGRAND HYATT-T2 ETD 08:25 L\nEQ\nSHERATON-T1 ETD 11:30 L\nEQ\nGRAND HYATT-T2 ETD 11:40 L\nEQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-03_CIQ Daily Activity on 03JUL.pdf"
+      ]
+    },
+    "2026-07-23": {
+      "last_saved_uidl": "UID7250-1782721316",
+      "last_subject": "rvsd FedEx PAX-IN & 승무원 List on 23JUL",
+      "last_sender": "Sun-Ju Lee <sun-ju.lee@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 23 JUL 2026\nRESER-\n-UP G/T REMARKS\nVATION\nT2-SHERATON ETA 11:45 L\n3/24 EQ\nGRAND HYATT-T2 ETD 12:55 L\n0L EQ\nLAN\nRESER-\n-UP G/T REMARKS\nVATION",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-23_RVSD CIQ Daily Activity on 23JUL.pdf"
+      ]
+    },
+    "2026-07-22": {
+      "last_saved_uidl": "UID7237-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 22JUL",
+      "last_sender": "Lee-Soon Choi <lchoi@fedex.com>",
+      "pdf_internal_date_text": "DUTY HOURS\nDATE : 22 JUL 2026\nRESER-\nK-UP G/T REMARKS\nVATION\nGRAND HYATT-T1 ETD 15:10 L\n25L EQ\nGRAND HYATT-T1 ETD 15:10 L\n25L EQ\nPLAN\nRESER-\nK-UP G/T REMARKS\nVATION",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-22_CIQ Daily Activity on 22Jul.pdf"
+      ]
+    },
+    "2026-07-21": {
+      "last_saved_uidl": "UID7235-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 21JUL",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 21 JUL 2026\nRESER-\nUP G/T REMARKS\nVATION\nT2-GRAND HYATT ETA 11:45 L\n/23 EQ\nT2-SHERATON ETA 14:25 L\n/22 EQ\nSHERATON-T2 ETD 08:25 L\nL EQ\nSHERATON-T2 ETD 16:40 L\nL EQ\nAN\nRESER-\nUP G/T REMARKS",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-21_CIQ Daily Activity 21JUL.pdf"
+      ]
+    },
+    "2026-07-20": {
+      "last_saved_uidl": "UID7232-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 20Jul",
+      "last_sender": "Jacob Kim <raehoon.kim@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 20 JUL 2026\nRESER-\nUP G/T REMARKS\nVATION\nT2-SHERATON ETA 10:55 L\n/20 EQ\nT2-SHERATON ETA 16:45 L\n/21 EQ\nT1-SHERATON ETA 15:00 L\n/21 SELF\nT2-SHERATON ETA 17:50 L\n/21 EQ\nSHERATON-T2 ETD 15:05 L\nL EQ\nAN",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-20_CIQ Daily Activity on 20jul.pdf"
+      ]
+    },
+    "2026-07-19": {
+      "last_saved_uidl": "UID7230-1782721316",
+      "last_subject": "RE: FedEx PAX-IN & 승무원 List on 19Jul",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "DUTY HOURS\nDATE : 19 JUL 2026\nRESER-\nCK-UP G/T REMARKS\nVATION\n7/18 입국 ETA L\n231/20 7/18 : Marriott times square seoul 투숙\n7/19 : GRAND HYATT 이동\n7/18 입국 ETA L\n231/20 7/18 : 개인 예약 Hotel 투숙\n7/19 : GRAND HYATT 이동\nT2-GRAND HYATT ETA 11:45 L",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-19_CIQ Daily Activity 19JUL.pdf"
+      ]
+    },
+    "2026-07-18": {
+      "last_saved_uidl": "UID7224-1782721316",
+      "last_subject": " FedEx PAX-IN & 승무원 List on 18Jul",
+      "last_sender": "Lee-Soon Choi <lchoi@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 18 JUL 2026\nRESER-\nP G/T REMARKS\nVATION\nSHERATON-T2 ETD 08:00 L\nEQ\nGRAND HYATT-T2 ETD 11:20 L\nEQ\nSHERATON-T2 ETD 18:45 L\nEQ\nSHERATON-T1 ETD 19:35 L\nEQ\nN",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-18_CIQ Daily Activity on 18Jul.pdf"
+      ]
+    },
+    "2026-07-16": {
+      "last_saved_uidl": "UID7215-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 16JUL",
+      "last_sender": "Do-Yeon Choi <doyeon.choi@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 16 JUL 2026\nRESER-\nP G/T REMARKS\nVATION\nT1-GRAND HYATT ETA 19:05 L\n17 SELF\nT2-SHERATON ETA 11:45 L\n17 EQ\nGRAND HYATT-T2 ETD 12:55L\nEQ\nGRAND HYATT-T1 ETD 15:10L\nEQ\nN",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-16_CIQ Daily Activity on 16JUL.pdf"
+      ]
+    },
+    "2026-07-25": {
+      "last_saved_uidl": "UID7261-1782721316",
+      "last_subject": "RVSD: FedEx PAX-IN & 승무원 List on 25Jul",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "DUTY HOURS\nDATE : 25 JUL 2026\nRESER-\nK-UP G/T REMARKS\nVATION\nT2-GRAND HYATT ETA 05:05 L\n06/26 EQ 답변 대기 중\nT2-AC MARRIOT ETA 16:55 L\n26/27 SELF\nSHERATON-T2 ETD 08:00 L\n:00L EQ\nGRAND HYATT-T2 ETD 11:20 L\n:35L EQ\nLAN",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-25_CIQ Daily Activity 25JUL.pdf"
+      ]
+    },
+    "2026-07-24": {
+      "last_saved_uidl": "UID7258-1782721316",
+      "last_subject": "RE: FedEx PAX-IN & 승무원 List on 24JUL",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 24 JUL 2026\nRESER-\nUP G/T REMARKS\nVATION\nT2-SHERATON ETA 10:55 L\n/25 EQ\nGRAND HYATT-T2 ETD 08:00 L\nL EQ\nGRAND HYATT-T2 ETD 11:20 L\nL EQ\nGRAND HYATT-T2 ETD 11:20 L\nL EQ\nN",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-07_JUL\\2026-07-24_CIQ Daily Activity 24JUL.pdf"
+      ]
+    },
+    "2026-08-14": {
+      "last_saved_uidl": "UID7350-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 14AUG",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 14 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nT2-SHERATON ETA 11:45 L\n15 EQ\nT1-SHERATON ETA 14:35 L\n15 EQ\nT2-SHERATON ETA 23:25 L\n15 EQ\nGRAND HYATT-T2 ETD 08:25 L\nEQ\nSHERATON-T1 ETD 11:30 L\nEQ\nSHERATON-T1 ETD 11:30 L",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-14_CIQ Daily Activity 14AUG.pdf"
+      ]
+    },
+    "2026-08-13": {
+      "last_saved_uidl": "UID7346-1782721316",
+      "last_subject": "RE: FedEx PAX-IN & 승무원 List on 13AUG",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 13 AUG 2026\nRESER-\nUP G/T REMARKS\nVATION\nT2-SHERATON ETA 05:35 L\n/14 EQ\nT2-GRAND HYATT ETA 06:20 L\n/14 SELF\nT2-SHERATON ETA 11:45 L\n/14 EQ\nT1-SHERATON ETA 15:35 L\n/14 SELF\nT2-SHERATON ETA 16:50 L\n/14 SELF\nT2-SHERATON ETA 17:20 L",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-13_CIQ Daily Activity on 13AUG.pdf"
+      ]
+    },
+    "2026-08-12": {
+      "last_saved_uidl": "UID7342-1782721316",
+      "last_subject": "RE: FedEx PAX-IN & 승무원 List on 12AUG",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 12 AUG 2026\nRESER-\nG/T REMARKS\nVATION\nT2-GRAND HYATT ETA 04:00 L\n3 SELF\nT1-GRAND HYATT ETA 04:20 L\n3 EQ\nT1-GRAND HYATT ETA 17:40 L\n4 SELF\nT2-SHERATON ETA 17:50 L\n3 EQ\nSHERATON-T2 ETD 09:35 L\nEQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-12_CIQ Daily Activity on 12AUG.pdf"
+      ]
+    },
+    "2026-08-11": {
+      "last_saved_uidl": "UID7336-1782721316",
+      "last_subject": "RE: FedEx PAX-IN & 승무원 List on 11AUG",
+      "last_sender": "Jacob Kim <raehoon.kim@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 11 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nT2-GRAND HYATT ETA 04:00 L\n12 EQ\nT1-SHERATON ETA 04:20 L\n12 SELF\nT2-GRAND HYATT ETA 11:45 L\n13 EQ\nAN\nRESER-\nP G/T REMARKS\nVATION",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-11_CIQ Daily Activity .pdf"
+      ]
+    },
+    "2026-08-10": {
+      "last_saved_uidl": "UID7333-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 10AUG",
+      "last_sender": "Seong-Jun Bae <seong-jun.bae@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 10 AUG 2026\nRESER-\n-UP G/T REMARKS\nVATION\nT1-GRAND HYATT ETA 16:20 L\n1/10 SELF\nAN\nRESER-\n-UP G/T REMARKS\nVATION\nGRAND HYATT-SPOT ETD 09:45 L\n7L EQ 11:02L",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-10_CIQ Daily Activity 10AUG.pdf"
+      ]
+    },
+    "2026-08-09": {
+      "last_saved_uidl": "UID7328-1782721316",
+      "last_subject": "RE:  FedEx PAX-IN & 승무원 List on 09AUG",
+      "last_sender": "Chang-Hyun Oh <chang.oh@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 09 AUG 2026\nRESER-\nG/T REMARKS\nVATION\nT1-NEST HOTEL ETA 15:45 L\n0 SELF (Arranged by himself)\nT1-GRAND HYATT ETA 15:00 L\n0 EQ\nT2-SHERATON ETA 23:25 L\n0 EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-09_CIQ DAILY ACTIVITY_09AUG_REV.pdf"
+      ]
+    },
+    "2026-08-08": {
+      "last_saved_uidl": "UID7321-1782721316",
+      "last_subject": "REV) FedEx PAX-IN & 승무원 List on 08AUG",
+      "last_sender": "Lee-Soon Choi <lchoi@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 08 AUG 2026\nRESER-\n-UP G/T REMARKS\nVATION\nT2-SHERATON ETA 17:15 L\n/09 EQ\nSHERATON-T2 ETD 08:45 L\n5L EQ\nRQ)\nGRAND HYATT-T2 ETD 11:20 L\n5L EQ\nGRAND HYATT-T2 ETD 11:40 L\nF\nGRAND HYATT-T2 ETD 20:05 L\n0L EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-08_CIQ Daily Activity on 08Aug.pdf"
+      ]
+    },
+    "2026-08-07": {
+      "last_saved_uidl": "UID7317-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 07AUG",
+      "last_sender": "Min-Uk Lee <min-uk.lee@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 07 AUG 2026\nRESER-\nUP G/T REMARKS\nVATION\nT1-GRAND HYATT ETA 15:45 L\n/08 SELF\nT2-GRAND HYATT ETA 16:50 L\n/08 SELF\nSHERATON-T1 ETD 11:30 L\nL EQ\nN\nRESER-",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-07_CIQ Daily Activity on 07AUG.pdf"
+      ]
+    },
+    "2026-08-06": {
+      "last_saved_uidl": "UID7314-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 06AUG",
+      "last_sender": "Do-Yeon Choi <doyeon.choi@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 06 AUG 2026\nRESER-\nUP G/T REMARKS\nVATION\nT1-GRAND HYATT ETA 04:20 L\n/07 EQ\nT2-SHERATON ETA 11:45 L\n/07 EQ\nGRAND HYATT-T2 ETD 09:35 L\n0L EQ\nSHERATON-T1 ETD 11:30 L\n0L EQ\nGRAND HYATT-T2 ETD 12:55 L\n0L EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-06_CIQ Daily Activity on 06AUG.pdf"
+      ]
+    },
+    "2026-08-04": {
+      "last_saved_uidl": "UID7303-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 04AUG",
+      "last_sender": "Chang-Hyun Oh <chang.oh@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 04 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nT2-GRAND HYATT ETA 11:45 L\n06 EQ\nSHERATON-T2 ETD 09:35 L\nEQ\nSHERATON-T1 ETD 11:30 L\nEQ\nSHERATON-T2 ETD 13:25 L\nEQ\nAN",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-04_CIQ DAILY ACTIVITY_04AUG.pdf"
+      ]
+    },
+    "2026-08-03": {
+      "last_saved_uidl": "UID7300-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 03AUG",
+      "last_sender": "Do-Yeon Choi <doyeon.choi@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 03 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nT2-GRAND HYATT ETA 11:45 L\n05 EQ\nT2-GRAND HYATT ETA 16:50 L\n04 SELF\nT2-SHERATON ETA 16:50 L\n04 EQ\nT1-GRAND HYATT ETA 17:30 L\n04 SELF\nSHERATON-T2 ETD 09:35 L\nL EQ\nN",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-03_CIQ Daily Activity on 03AUG.pdf"
+      ]
+    },
+    "2026-08-02": {
+      "last_saved_uidl": "UID7298-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 02AUG",
+      "last_sender": "Chu-Ah Lee <chu.lee@fedex.com>",
+      "pdf_internal_date_text": "DUTY HOURS\nDATE : 02 AUG 2026\nRESER-\nCK-UP G/T REMARKS\nVATION\nT2-GRAND HYATT ETA 11:45 L\n924/03 EQ\nT2-GRAND HYATT ETA 11:45 L\n161/04 EQ\nT1-GRAND HYATT ETA 15:00 L",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-02_CIQ Daily Activity on 02AUG.pdf"
+      ]
+    },
+    "2026-08-01": {
+      "last_saved_uidl": "UID7294-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 01AUG",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "DUTY HOURS\nDATE : 01 AUG 2026\nRESER-\nCK-UP G/T REMARKS\nVATION\nT2-SHERATON ETA 05:25 L\n6015/01 EQ\nSHERATON-T2 ETD 08:00 L\n5:00L EQ\nGRAND HYATT-T2 ETD 11:20 L\n7:35L EQ\nLAN\nRESER-\nCK-UP G/T REMARKS",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-01_CIQ Daily Activity 01AUG.pdf"
+      ]
+    },
+    "2026-08-15": {
+      "last_saved_uidl": "UID7355-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 15AUG",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "DUTY HOURS\nDATE : 15 AUG 2026\nRESER-\nK-UP G/T REMARKS\nVATION\nT1-GRAND HYATT ETA 17:30 L\n835/17 SELF\nGRAND HYATT-T2 ETD 11:20 L\n:35L EQ\nSHERATON-T2 ETD 18:25 L\n:25L EQ\nGRAND HYATT-T2 ETD 18:55 L\n:10L EQ\nLAN",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-15_CIQ Daily Activity 15AUG.pdf"
+      ]
+    },
+    "2026-08-22": {
+      "last_saved_uidl": "UID7381-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 22AUG",
+      "last_sender": "Chang-Hyun Oh <chang.oh@fedex.com>",
+      "pdf_internal_date_text": "DUTY HOURS\nDATE : 22 AUG 2026\nRESER-\nUP G/T REMARKS\nVATION\nMondrian Itaewon-T2 ETD 08:50 L\nL EQ\nSHERATON-T2 ETD 19:40 L\nL EQ\nSHERATON-T2 ETD 20:50 L\nL EQ\nLAN\nRESER-\nUP G/T REMARKS\nVATION",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-22_CIQ DAILY ACTIVITY 22AUG.pdf"
+      ]
+    },
+    "2026-08-20": {
+      "last_saved_uidl": "UID7375-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 20AUG",
+      "last_sender": "Chang-Hyun Oh <chang.oh@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 20 AUG 2026\nRESER-\n-UP G/T REMARKS\nVATION\nSHERATON-T1 ETD 11:30 L\n0L EQ\nGRAND HYATT-T2 ETD 11:40 L\n5L EQ\nSHERATON-T2 ETD 18:55 L\n5L EQ\nGRAND HYATT-T2 ETD 19:45 L\n0L EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-20_CIQ DAILY ACTIVITY 20AUG.pdf"
+      ]
+    },
+    "2026-08-19": {
+      "last_saved_uidl": "UID7371-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 19AUG",
+      "last_sender": "Chang-Hyun Oh <chang.oh@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 19 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nT1-GRAND HYATT ETA 01:40 L\nT1 3층 10 GATE 05:00L\nE.SO & A. LEWIS 같이 출발\n20 EQ\nETA 04:20 L\nT2-GRAND HYATT ETA 17:20 L\n21 EQ\nSHERATON-T1 ETD 11:30 L\nEQ\nGRAND HYATT-T1 ETD 15:10 L\nEQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-19_CIQ DAILY ACTIVITY 19AUG.pdf"
+      ]
+    },
+    "2026-08-18": {
+      "last_saved_uidl": "UID7366-1782721316",
+      "last_subject": "RE: FedEx PAX-IN & 승무원 List on 18AUG",
+      "last_sender": "Chang-Hyun Oh <chang.oh@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 18 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nT2-GRAND HYATT ETA 04:40 L\n9 SELF\nT2-SHERATON ETA 11:45 L\n9 EQ\nT2-GRAND HYATT ETA 11:45 L\n0 EQ\nT1-GRAND HYATT ETA 15:00 L\n9 EQ\nT2-SHERATON ETA 18:35 L\n9 EQ\nT2-SHERATON ETA 22:35 L\n9 EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-18_CIQ DAILY ACTIVITY 18AUG.pdf"
+      ]
+    },
+    "2026-08-17": {
+      "last_saved_uidl": "UID7362-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 17AUG",
+      "last_sender": "Chu-Ah Lee <chu.lee@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 17 AUG 2026\nRESER-\nUP G/T REMARKS\nVATION\nT2-SHERATON ETA 11:45 L\n1/18 EQ\nT2-SHERATON ETA 16:50 L\n1/18 EQ\nSHERATON-T2 ETD 12:55 L\n5L EQ\nAN\nRESER-\nUP G/T REMARKS\nVATION",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-17_CIQ Daily Activity on 17AUG.pdf"
+      ]
+    },
+    "2026-08-16": {
+      "last_saved_uidl": "UID7358-1782721316",
+      "last_subject": "RE: FedEx PAX-IN & 승무원 List on 16AUG",
+      "last_sender": "Chang-Hyun Oh <chang.oh@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 16 AUG 2026\nRESER-\nG/T REMARKS\nVATION\nT2-GRAND HYATT ETA 04:05 L\n7 EQ\nT2-GRAND HYATT ETA 11:45 L\n7 EQ\nT1-GRAND HYATT ETA 15:00 L\n7 EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-16_CIQ DAILY ACTIVITY 16AUG_REV.pdf"
+      ]
+    },
+    "2026-08-31": {
+      "last_saved_uidl": "UID7415-1782721316",
+      "last_subject": " FedEx PAX-IN & 승무원 List on 31AUG",
+      "last_sender": "Jaynie Jeong <jaynie.jeong@fedex.com>",
+      "pdf_internal_date_text": "Y HOURS\nDATE : 31 AUG 2026\nP RESER- G/T REMARKS\nVATION\nT1-GRAND HYATT ETA 14:05 L\n1 SELF\nT1-GRAND HYATT ETA 04:20 L\n1 EQ\nT2-SHERATON ETA 11:45 L\n1 EQ\nT2-SHERATON ETA 14:10 L\n1 EQ\nT2-SHERATON ETA 14:20 L\n1 EQ\nT1-GRAND HYATT ETA 15:00 L\n1 EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-31_CIQ Daily Activity 1.pdf"
+      ]
+    },
+    "2026-08-30": {
+      "last_saved_uidl": "UID7413-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 30AUG",
+      "last_sender": "Chang-Hyun Oh <chang.oh@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 30 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nSHERATON-T1 ETD 11:30 L\nEQ\nSHERATON-T2 ETD 11:40 L\nEQ\nGRAND HYATT-T2 ETD 11:40 L\nEQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-30_CIQ DAILY ACTIVITY 30AUG.pdf"
+      ]
+    },
+    "2026-08-28": {
+      "last_saved_uidl": "UID7403-1782721316",
+      "last_subject": "RE: FedEx PAX-IN & 승무원 List on 28AUG",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 28 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nGRAND HYATT-T2 ETD 08:00 L\nL EQ\nSHERATON-T2 ETD 19:20 L\nL EQ\nGRAND HYATT-T2 ETD 23:35 L\nL EQ\nN\nRESER-\nP G/T REMARKS\nVATION",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-28_CIQ Daily Activity .pdf"
+      ]
+    },
+    "2026-08-27": {
+      "last_saved_uidl": "UID7399-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 27AUG",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 27 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nT2-SHERATON ETA 11:45 L\n28 EQ\nT1-GRAND HYATT ETA 22:20 L\n29 SELF\nGRAND HYATT-T2 ETD 08:05 L\nL EQ\nSHERATON-T1 ETD 11:30 L\nL EQ\nGRAND HYATT-T2 ETD 12:55 L\nL EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-27_CIQ Daily Activity 27AUG.pdf"
+      ]
+    },
+    "2026-08-26": {
+      "last_saved_uidl": "UID7395-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 26AUG",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 26 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nT1-GRAND HYATT ETA 15:20 L\n28 SELF\nT1-GRAND HYATT ETA 15:45 L\n28 SELF\nGRAND HYATT-T1 ETD 15:10 L\nL EQ\nGRAND HYATT-T2 ETD 18:45 L\nL EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-26_CIQ Daily Activity 26AUG.pdf"
+      ]
+    },
+    "2026-08-25": {
+      "last_saved_uidl": "UID7392-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 25AUG",
+      "last_sender": "Seung-Man Kang <seungman.kang@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 25 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nT2-GRAND HYATT ETA 10:15 L\n26 SELF\nT2-GRAND HYATT ETA 11:45 L\n27 EQ\nT1-GRAND HYATT ETA 15:00 L\n26 EQ\nT2-SHERATON ETA 22:35 L\n26 EQ\nSHERATON-T2 ETD 08:25 L\nL EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-25_CIQ Daily Activity 25AUG.pdf"
+      ]
+    },
+    "2026-08-23": {
+      "last_saved_uidl": "UID7385-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 23AUG",
+      "last_sender": "Ki-Bum So <ki-bum.so@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 23 AUG 2026\nRESER-\nP G/T REMARKS\nVATION\nT2-GRAND HYATT ETA 11:45 L\n4 EQ\nGRAND HYATT-T1 ETD 11:30 L\nEQ\nSHERATON-T2 ETD 12:55 L\nEQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\airman_auto_project\\incoming_pdfs\\2026-08_AUG\\2026-08-23_CIQ Daily Activity 23AUG.pdf"
+      ]
+    },
+    "2026-09-08": {
+      "last_saved_uidl": "UID7461-1782721316",
+      "last_subject": "  FedEx PAX-IN & 승무원 List on 08Sep",
+      "last_sender": "Lee-Soon Choi <lchoi@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 08 SEP 2026\nRESER-\n-UP G/T REMARKS\nVATION\nT1-GRAND HYATT ETA 04:20 L\n6/09 EQ\nT2-GRAND HYATT ETA 11:45 L\n1/10 EQ\nT2-SHERATON ETA 14:25 L\n3/09 EQ\nSHERATON-T2 ETD 08:50 L\n0L EQ\nGRAND HYATT-T1 ETD 11:30 L\n5L EQ\nSHERATON-T2 ETD 18:55 L",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\FX_auto_activity\\incoming_pdfs\\2026-09_SEP\\2026-09-08_CIQ Daily Activity 08SEP.pdf"
+      ]
+    },
+    "2026-09-07": {
+      "last_saved_uidl": "UID7458-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 07SEP",
+      "last_sender": "Seong-Jun Bae <seong-jun.bae@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 07 SEP 2026\nRESER-\nUP G/T REMARKS\nVATION\nT2-SHERATON ETA 13:00 L\n/08 SELF\nT1-SHERATON ETA 14:05 L\n1/09 SELF\nT2-SHERATON ETA 16:50 L\n1/09 SELF\nAN\nRESER-\nUP G/T REMARKS\nVATION\n여객-SHERATON ETA 08:05 L\n1/08 EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\FX_auto_activity\\incoming_pdfs\\2026-09_SEP\\2026-09-07_CIQ Daily Activity 07SEP.pdf"
+      ]
+    },
+    "2026-09-06": {
+      "last_saved_uidl": "UID7441-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 06SEP",
+      "last_sender": "Ki-Bum So <ki-bum.so@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 06 SEP 2026\nRESER-\nP G/T REMARKS\nVATION\nT2-GRAND HYATT ETA 11:45 L\n08 EQ\nT2-SHERATON ETA 15:55 L\n8 EQ\nT2-SHERATON ETA 23:25 L\n07 EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\FX_auto_activity\\incoming_pdfs\\2026-09_SEP\\2026-09-06_CIQ DAILY ACTIVITY 06SEP.pdf"
+      ]
+    },
+    "2026-09-05": {
+      "last_saved_uidl": "UID7438-1782721316",
+      "last_subject": "REVISED: FedEx PAX-IN & 승무원 List on 05SEP",
+      "last_sender": "Dong-Bum Shin <dong-bum.shin@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 05 SEP 2026\nRESER-\nUP G/T REMARKS\nVATION\nSHERATON-T2 ETD 08:50 L\nL EQ\nSHERATON-T2 ETD 08:50 L\nL EQ\nSHERATON-T1 ETD 11:30 L\nL EQ\nSHERATON-T2 ETD 13:50 L\nL EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\FX_auto_activity\\incoming_pdfs\\2026-09_SEP\\2026-09-05_CIQ Daily Activity 05SEP.pdf"
+      ]
+    },
+    "2026-09-03": {
+      "last_saved_uidl": "UID7424-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 03SEP",
+      "last_sender": "Do-Yeon Choi <doyeon.choi@fedex.com>",
+      "pdf_internal_date_text": "Y HOURS\nDATE : 03 SEP 2026\nRESER-\nP G/T REMARKS\nVATION\nT2-SHERATON ETA 14:10 L\n04 SELF\nT1-SHERATON ETA 15:45 L\n04 EQ\nT2-SHERATON ETA 16:40 L\n04 EQ\nT1-SHERATON ETA 22:20 L\n04 SELF\nT1-ICN HYATT ETA 22:25 L\n04 SELF\nSHERATON-T2 ETD 09:35 L",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\FX_auto_activity\\incoming_pdfs\\2026-09_SEP\\2026-09-03_CIQ Daily Activity on 03SEP.pdf"
+      ]
+    },
+    "2026-09-02": {
+      "last_saved_uidl": "UID7422-1782721316",
+      "last_subject": " FedEx PAX-IN & 승무원 List on 02SEP",
+      "last_sender": "Jacob Kim <raehoon.kim@fedex.com>",
+      "pdf_internal_date_text": "UTY HOURS\nDATE : 02 SEP 2026\nRESER-\nP G/T REMARKS\nVATION\nT2-SHERATON ETA 04:00 L\n02 EQ\nT1-SHERATON ETA 04:20 L\n02 SELF\nSHERATON-T2 ETD 08:45 L\nSELF\nSHERATON-T2 ETD 10:15 L\nSELF\nSHERATON-T2 ETD 16:25 L",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\FX_auto_activity\\incoming_pdfs\\2026-09_SEP\\2026-09-02_CIQ Daily Activity on 02SEP.pdf"
+      ]
+    },
+    "2026-09-01": {
+      "last_saved_uidl": "UID7418-1782721316",
+      "last_subject": "  FedEx PAX-IN & 승무원 List on 01SEP",
+      "last_sender": "Jacob Kim <raehoon.kim@fedex.com>",
+      "pdf_internal_date_text": "Y HOURS\nDATE : 01 SEP 2026\nUP RESER- G/T REMARKS\nVATION\nT1-GRAND HYATT ETA 04:20 L\n/02 SELF\nT2-GRAND HYATT ETA 11:45 L\n/03 EQ\nT1-GRAND HYATT ETA 15:00 L\n/02 EQ\nT1-GRAND HYATT ETA 15:45 L\n/02 SELF\nT2-GRAND HYATT ETA 17:20 L\n/02 EQ 답변 대기 중\nSHERATON-T2 ETD 08:25 L\nL EQ",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\FX_auto_activity\\incoming_pdfs\\2026-09_SEP\\2026-09-01_CIQ Daily Activity on 01SEP.pdf"
+      ]
+    },
+    "2026-09-04": {
+      "last_saved_uidl": "UID7431-1782721316",
+      "last_subject": "FedEx PAX-IN & 승무원 List on 04SEP",
+      "last_sender": "Hyung-Tae Kim <hkim18@fedex.com>",
+      "pdf_internal_date_text": "TY HOURS\nDATE : 04 SEP 2026\nRESER-\nP G/T REMARKS\nVATION\nT1-GRAND HYATT ETD 04:20 L\n05 EQ\nT2-SHERATON ETD 15:20 L\n05 SELF\nT2-GRAND HYATT ETD 16:50 L\n07 EQ\nGRAND HYATT-T2 ETD 08:00 L\nEQ\nSHERATON-T1 ETD 11:30 L\nEQ\nGRAND HYATT-T1 ETD 19:35 L",
+      "saved_files": [
+        "D:\\Users\\Airman02\\Desktop\\조하늘\\python\\FX_auto_activity\\incoming_pdfs\\2026-09_SEP\\2026-09-04_Airman on 04SEP.pdf"
+      ]
+    }
+  }
+}

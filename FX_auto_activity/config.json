@@ -1,0 +1,44 @@
+{
+  "pop3_host": "webmail.airmankorea.com",
+  "pop3_port": 110,
+  "use_ssl": false,
+   "timeout": 120,
+
+  "email": "fedex@airmankorea.com",
+  "password": "@airman2025",
+
+  "save_dir": "D:/Users/Airman02/Desktop/조하늘/python/FX_auto_activity/incoming_pdfs",
+
+  "target_senders": [],
+  
+  "subject_keywords": [
+    "schedule",
+    "skd",
+    "List on",
+    "승무원",
+    "UPDATE",
+    "RE",
+    "Revised",
+    "REVISED"
+
+  ],
+
+   "attachment_include_keywords": [
+    "ciq daily activity",
+    "CIQ daily activity",
+    "ciq",
+    "daily",
+    "airman",
+    "pax-in"
+  ],
+  "attachment_exclude_keywords": [
+  "pax-in",
+  "paxin"
+  ],
+  "max_recent_emails": 3000,
+  "max_dates_to_save": 35,
+  "target_date_from": "2026-09-01",
+  "target_date_to": "2026-09-08",
+  "stop_after_older_dates_count": 7,
+  "delete_old_files_when_new_pdf_found": true
+}
